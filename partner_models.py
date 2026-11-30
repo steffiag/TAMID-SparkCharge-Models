@@ -60,29 +60,53 @@ def annual_profit(partner: Partner, kwh: float) -> float:
 
 partners = [
     Partner(
-        name="Northeastern University",
-        partner_type="University",
-        location_type = "small",
-        annual_fixed_cost=18_000,
-        cost_per_kwh=13 / ASSUMED_KWH_PER_SESSION,
-        revenue_per_kwh=25 / ASSUMED_KWH_PER_SESSION,
+        name="Zipcar",  
+        partner_type="Car-sharing co.",
+        location_type="small",  
+        annual_fixed_cost=40_000,  # $200k equipment midpoint / assumed 5 years: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
+        cost_per_kwh=0.2310 / 0.90,  # MA commercial rate / assumed 90% efficiency: https://www.eia.gov/electricity/annual/html/epa_02_10.html
+        revenue_per_kwh=0.49,  # https://content.boston.gov/departments/transportation/recharge-boston-electric-vehicle-resources
         scenarios=[
-            Scenario("Low", evs_served_per_year=40, kwh_per_ev_per_year=18 * ASSUMED_KWH_PER_SESSION),
-            Scenario("Medium", evs_served_per_year=100, kwh_per_ev_per_year=18 * ASSUMED_KWH_PER_SESSION),
-            Scenario("High", evs_served_per_year=160, kwh_per_ev_per_year=18 * ASSUMED_KWH_PER_SESSION),
+            Scenario(
+                "Low",
+                evs_served_per_year=20,  
+                kwh_per_ev_per_year=2_200,  # DOE average of 22 kWh * project notes 100 https://www.energy.gov/cmei/vehicles/articles/fotw-1319-december-4-2023-ev-charging-paid-dc-fast-charging-stations-average
+            ),
+            Scenario(
+                "Medium",
+                evs_served_per_year=50,  
+                kwh_per_ev_per_year=3_300,  # 150 sessions from project notes × same DOE average of 22 kWh.
+            ),
+            Scenario(
+                "High",
+                evs_served_per_year=100,  # Project notes, p. 3: assumed EV count.
+                kwh_per_ev_per_year=4_400,  # 200 sessions from project notes × same DOE average of 22 kWh.
+            ),
         ],
     ),
     Partner(
-        name="Avalon North Station",
-        partner_type="Residential property",
-        location_type = "large",
-        annual_fixed_cost=12_000,
-        cost_per_kwh=15 / ASSUMED_KWH_PER_SESSION,
-        revenue_per_kwh=25 / ASSUMED_KWH_PER_SESSION,
+        name="Waymo",
+        partner_type="Autonomous ride-hailing",
+        location_type="small",
+        annual_fixed_cost=40_000,  # $200k equipment midpoint / assumed 5 years: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
+        cost_per_kwh=0.2310 / 0.90,  # MA commercial rate / assumed 90% efficiency: https://www.eia.gov/electricity/annual/html/epa_02_10.html
+        revenue_per_kwh=0.45,  # assumed fleet charging price.
         scenarios=[
-            Scenario("Low", evs_served_per_year=25, kwh_per_ev_per_year=12 * ASSUMED_KWH_PER_SESSION),
-            Scenario("Medium", evs_served_per_year=50, kwh_per_ev_per_year=12 * ASSUMED_KWH_PER_SESSION),
-            Scenario("High", evs_served_per_year=100, kwh_per_ev_per_year=12 * ASSUMED_KWH_PER_SESSION),
+            Scenario(
+                "Low",
+                evs_served_per_year=5, 
+                kwh_per_ev_per_year=5_720,  # 1,000 mi/week × 0.44 kWh/mi × 52 × assumed 25% share: https://www.fueleconomy.gov/m/m.do?action=vehicles&id=41413
+            ),
+            Scenario(
+                "Medium",
+                evs_served_per_year=12,  # Generic deployment example: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
+                kwh_per_ev_per_year=5_720,  # Same as low
+            ),
+            Scenario(
+                "High",
+                evs_served_per_year=50,  # Assumed expansion of a future Greater Boston pilot.
+                kwh_per_ev_per_year=5_720,  # Same as low
+            ),
         ],
     ),
 ]
