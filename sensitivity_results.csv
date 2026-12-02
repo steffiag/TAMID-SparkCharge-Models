@@ -1,127 +1,127 @@
 case,scenario,partner,max_kwh_per_unit,break_even_price,profit,npv_at_10%
 Current inputs,full unit,Zipcar,264000,0.3649,33019.77,
-Current inputs,full unit,Voltrek,264000,0.3649,33019.77,
+Current inputs,full unit,Voltrek,640000,0.3013,120740.57,
 Current inputs,full unit,Highland Electric Fleets,640000,0.3013,139940.57,
 "3,000 productive hours",full unit,Zipcar,396000,0.3289,63815.37,
-"3,000 productive hours",full unit,Voltrek,396000,0.3289,63815.37,
+"3,000 productive hours",full unit,Voltrek,960000,0.2865,195396.57,
 "3,000 productive hours",full unit,Highland Electric Fleets,960000,0.2865,224196.57,
 125 kW,full unit,Zipcar,250000,0.371,29753.57,
 125 kW,full unit,Voltrek,250000,0.371,29753.57,
 125 kW,full unit,Highland Electric Fleets,250000,0.371,37253.57,
 2 ports,full unit,Zipcar,132000,0.4732,2224.17,
-2 ports,full unit,Voltrek,132000,0.4732,2224.17,
+2 ports,full unit,Voltrek,450000,0.3202,76413.57,
 2 ports,full unit,Highland Electric Fleets,450000,0.3202,89913.57,
 "10-year life, 10% residual",full unit,Zipcar,264000,0.3249,43591.2,
-"10-year life, 10% residual",full unit,Voltrek,264000,0.3249,43591.2,
+"10-year life, 10% residual",full unit,Voltrek,640000,0.2848,131312.0,
 "10-year life, 10% residual",full unit,Highland Electric Fleets,640000,0.2848,150512.0,
 "125 kW, 2 ports, 2,000 h, 7-yr life",full unit,Zipcar,132000,0.4732,2224.17,
-"125 kW, 2 ports, 2,000 h, 7-yr life",full unit,Voltrek,132000,0.4732,2224.17,
+"125 kW, 2 ports, 2,000 h, 7-yr life",full unit,Voltrek,250000,0.371,29753.57,
 "125 kW, 2 ports, 2,000 h, 7-yr life",full unit,Highland Electric Fleets,250000,0.371,37253.57,
-Current inputs,Low,portfolio,,,-158393.75,-117540.34
+Current inputs,Low,portfolio,,,41390.21,26434.88
 Current inputs,Low,Zipcar,,,-91590.53,
-Current inputs,Low,Voltrek,,,-35609.68,
-Current inputs,Low,Highland Electric Fleets,,,-31193.55,
-Current inputs,Medium,portfolio,,,138088.93,99266.55
-Current inputs,Medium,Zipcar,,,78279.1,
-Current inputs,Medium,Voltrek,,,30411.59,
-Current inputs,Medium,Highland Electric Fleets,,,29398.23,
-Current inputs,High,portfolio,,,866976.34,604801.6
+Current inputs,Low,Voltrek,,,78494.99,
+Current inputs,Low,Highland Electric Fleets,,,54485.74,
+Current inputs,Medium,portfolio,,,602728.86,431223.46
+Current inputs,Medium,Zipcar,,,110417.92,
+Current inputs,Medium,Voltrek,,,304698.66,
+Current inputs,Medium,Highland Electric Fleets,,,187612.28,
+Current inputs,High,portfolio,,,1826505.59,1267281.09
 Current inputs,High,Zipcar,,,566270.54,
-Current inputs,High,Voltrek,,,175466.54,
-Current inputs,High,Highland Electric Fleets,,,125239.26,
-"3,000 productive hours",Low,portfolio,,,-158393.75,-117540.34
+Current inputs,High,Voltrek,,,702144.47,
+Current inputs,High,Highland Electric Fleets,,,558090.59,
+"3,000 productive hours",Low,portfolio,,,41390.21,26434.88
 "3,000 productive hours",Low,Zipcar,,,-91590.53,
-"3,000 productive hours",Low,Voltrek,,,-35609.68,
-"3,000 productive hours",Low,Highland Electric Fleets,,,-31193.55,
-"3,000 productive hours",Medium,portfolio,,,200530.47,139976.4
-"3,000 productive hours",Medium,Zipcar,,,140720.65,
-"3,000 productive hours",Medium,Voltrek,,,30411.59,
-"3,000 productive hours",Medium,Highland Electric Fleets,,,29398.23,
-"3,000 productive hours",High,portfolio,,,1105710.28,770470.62
+"3,000 productive hours",Low,Voltrek,,,78494.99,
+"3,000 productive hours",Low,Highland Electric Fleets,,,54485.74,
+"3,000 productive hours",Medium,portfolio,,,727611.94,512643.15
+"3,000 productive hours",Medium,Zipcar,,,172859.46,
+"3,000 productive hours",Medium,Voltrek,,,345778.62,
+"3,000 productive hours",Medium,Highland Electric Fleets,,,208973.86,
+"3,000 productive hours",High,portfolio,,,2093810.95,1454611.67
 "3,000 productive hours",High,Zipcar,,,744950.0,
-"3,000 productive hours",High,Voltrek,,,213534.97,
-"3,000 productive hours",High,Highland Electric Fleets,,,147225.31,
-125 kW,Low,portfolio,,,-158393.75,-117540.34
+"3,000 productive hours",High,Voltrek,,,754766.09,
+"3,000 productive hours",High,Highland Electric Fleets,,,594094.86,
+125 kW,Low,portfolio,,,-77466.94,-59192.65
 125 kW,Low,Zipcar,,,-91590.53,
-125 kW,Low,Voltrek,,,-35609.68,
-125 kW,Low,Highland Electric Fleets,,,-31193.55,
-125 kW,Medium,portfolio,,,138088.93,99266.55
-125 kW,Medium,Zipcar,,,78279.1,
-125 kW,Medium,Voltrek,,,30411.59,
-125 kW,Medium,Highland Electric Fleets,,,29398.23,
-125 kW,High,portfolio,,,746812.94,522401.09
+125 kW,Low,Voltrek,,,1237.85,
+125 kW,Low,Highland Electric Fleets,,,12885.74,
+125 kW,Medium,portfolio,,,369091.69,260770.01
+125 kW,Medium,Zipcar,,,81925.18,
+125 kW,Medium,Voltrek,,,169735.22,
+125 kW,Medium,Highland Electric Fleets,,,117431.29,
+125 kW,High,portfolio,,,1377554.67,957517.37
 125 kW,High,Zipcar,,,534733.03,
-125 kW,High,Voltrek,,,119286.74,
-125 kW,High,Highland Electric Fleets,,,92793.17,
-2 ports,Low,portfolio,,,-158393.75,-117540.34
+125 kW,High,Voltrek,,,454305.26,
+125 kW,High,Highland Electric Fleets,,,388516.39,
+2 ports,Low,portfolio,,,41390.21,26434.88
 2 ports,Low,Zipcar,,,-91590.53,
-2 ports,Low,Voltrek,,,-35609.68,
-2 ports,Low,Highland Electric Fleets,,,-31193.55,
-2 ports,Medium,portfolio,,,-67209.76,-49751.49
-2 ports,Medium,Zipcar,,,-64578.04,
-2 ports,Medium,Voltrek,,,-6943.7,
-2 ports,Medium,Highland Electric Fleets,,,4311.97,
-2 ports,High,portfolio,,,187917.39,122694.15
+2 ports,Low,Voltrek,,,78494.99,
+2 ports,Low,Highland Electric Fleets,,,54485.74,
+2 ports,Medium,portfolio,,,404598.97,278820.92
+2 ports,Medium,Zipcar,,,-32439.22,
+2 ports,Medium,Voltrek,,,268335.01,
+2 ports,Medium,Highland Electric Fleets,,,168703.18,
+2 ports,High,portfolio,,,1236072.53,847991.84
 2 ports,High,Zipcar,,,65891.05,
-2 ports,High,Voltrek,,,62201.93,
-2 ports,High,Highland Electric Fleets,,,59824.41,
-"10-year life, 10% residual",Low,portfolio,,,-61559.46,-45784.12
+2 ports,High,Voltrek,,,648675.16,
+2 ports,High,Highland Electric Fleets,,,521506.32,
+"10-year life, 10% residual",Low,portfolio,,,138224.49,98191.1
 "10-year life, 10% residual",Low,Zipcar,,,-38733.38,
-"10-year life, 10% residual",Low,Voltrek,,,-13331.78,
-"10-year life, 10% residual",Low,Highland Electric Fleets,,,-9494.3,
-"10-year life, 10% residual",Medium,portfolio,,,257603.73,185780.78
-"10-year life, 10% residual",Medium,Zipcar,,,154239.62,
-"10-year life, 10% residual",Medium,Voltrek,,,56467.69,
-"10-year life, 10% residual",Medium,Highland Electric Fleets,,,46896.41,
-"10-year life, 10% residual",High,portfolio,,,1172122.29,822389.09
+"10-year life, 10% residual",Low,Voltrek,,,107080.14,
+"10-year life, 10% residual",Low,Highland Electric Fleets,,,69877.74,
+"10-year life, 10% residual",Medium,portfolio,,,745347.03,532800.33
+"10-year life, 10% residual",Medium,Zipcar,,,186378.43,
+"10-year life, 10% residual",Medium,Voltrek,,,348552.38,
+"10-year life, 10% residual",Medium,Highland Electric Fleets,,,210416.21,
+"10-year life, 10% residual",High,portfolio,,,2164443.12,1508111.31
 "10-year life, 10% residual",High,Zipcar,,,783084.92,
-"10-year life, 10% residual",High,Voltrek,,,231459.77,
-"10-year life, 10% residual",High,Highland Electric Fleets,,,157577.59,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Low,portfolio,,,-158393.75,-117540.34
+"10-year life, 10% residual",High,Voltrek,,,774061.33,
+"10-year life, 10% residual",High,Highland Electric Fleets,,,607296.86,
+"125 kW, 2 ports, 2,000 h, 7-yr life",Low,portfolio,,,-77466.94,-59192.65
 "125 kW, 2 ports, 2,000 h, 7-yr life",Low,Zipcar,,,-91590.53,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Low,Voltrek,,,-35609.68,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Low,Highland Electric Fleets,,,-31193.55,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,portfolio,,,-67209.76,-49751.49
-"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Zipcar,,,-64578.04,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Voltrek,,,-6943.7,
-"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Highland Electric Fleets,,,4311.97,
-"125 kW, 2 ports, 2,000 h, 7-yr life",High,portfolio,,,187917.39,122694.15
+"125 kW, 2 ports, 2,000 h, 7-yr life",Low,Voltrek,,,1237.85,
+"125 kW, 2 ports, 2,000 h, 7-yr life",Low,Highland Electric Fleets,,,12885.74,
+"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,portfolio,,,254727.29,174049.51
+"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Zipcar,,,-32439.22,
+"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Voltrek,,,169735.22,
+"125 kW, 2 ports, 2,000 h, 7-yr life",Medium,Highland Electric Fleets,,,117431.29,
+"125 kW, 2 ports, 2,000 h, 7-yr life",High,portfolio,,,908712.7,619504.62
 "125 kW, 2 ports, 2,000 h, 7-yr life",High,Zipcar,,,65891.05,
-"125 kW, 2 ports, 2,000 h, 7-yr life",High,Voltrek,,,62201.93,
-"125 kW, 2 ports, 2,000 h, 7-yr life",High,Highland Electric Fleets,,,59824.41,
-Dedicated units for Voltrek and Highland,Low,portfolio,,,-277250.89,-203167.87
+"125 kW, 2 ports, 2,000 h, 7-yr life",High,Voltrek,,,454305.26,
+"125 kW, 2 ports, 2,000 h, 7-yr life",High,Highland Electric Fleets,,,388516.39,
+Dedicated units for Voltrek and Highland,Low,portfolio,,,-77466.94,-59192.65
 Dedicated units for Voltrek and Highland,Low,Zipcar,,,-91590.53,
-Dedicated units for Voltrek and Highland,Low,Voltrek,,,-94256.29,
-Dedicated units for Voltrek and Highland,Low,Highland Electric Fleets,,,-91404.07,
-Dedicated units for Voltrek and Highland,Medium,portfolio,,,20374.64,14462.36
-Dedicated units for Voltrek and Highland,Medium,Zipcar,,,78279.1,
-Dedicated units for Voltrek and Highland,Medium,Voltrek,,,-16880.81,
-Dedicated units for Voltrek and Highland,Medium,Highland Electric Fleets,,,-41023.66,
-Dedicated units for Voltrek and Highland,High,portfolio,,,809887.96,561565.72
+Dedicated units for Voltrek and Highland,Low,Voltrek,,,36894.99,
+Dedicated units for Voltrek and Highland,Low,Highland Electric Fleets,,,-22771.4,
+Dedicated units for Voltrek and Highland,Medium,portfolio,,,547456.12,387129.11
+Dedicated units for Voltrek and Highland,Medium,Zipcar,,,110417.92,
+Dedicated units for Voltrek and Highland,Medium,Voltrek,,,305507.94,
+Dedicated units for Voltrek and Highland,Medium,Highland Electric Fleets,,,131530.25,
+Dedicated units for Voltrek and Highland,High,portfolio,,,1736452.02,1205586.9
 Dedicated units for Voltrek and Highland,High,Zipcar,,,566270.54,
-Dedicated units for Voltrek and Highland,High,Voltrek,,,148120.12,
-Dedicated units for Voltrek and Highland,High,Highland Electric Fleets,,,95497.3,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,portfolio,,,-136439.46,-99729.46
+Dedicated units for Voltrek and Highland,High,Voltrek,,,657780.43,
+Dedicated units for Voltrek and Highland,High,Highland Electric Fleets,,,512401.06,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,portfolio,,,63344.49,44245.75
 "Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,Zipcar,,,-38733.38,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,Voltrek,,,-50279.15,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,Highland Electric Fleets,,,-47426.93,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,portfolio,,,183443.73,132354.14
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Zipcar,,,154239.62,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Voltrek,,,26673.48,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Highland Electric Fleets,,,2530.63,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,portfolio,,,1136156.61,795150.48
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,Voltrek,,,80872.14,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Low,Highland Electric Fleets,,,21205.74,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,portfolio,,,710525.2,505020.89
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Zipcar,,,186378.43,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Voltrek,,,349062.23,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",Medium,Highland Electric Fleets,,,175084.54,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,portfolio,,,2107709.37,1469243.97
 "Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,Zipcar,,,783084.92,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,Voltrek,,,214231.52,
-"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,Highland Electric Fleets,,,138840.16,
-Inflate existing unit fixed costs,Low,portfolio,,,-177612.18,-130539.41
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,Voltrek,,,746111.98,
+"Dedicated units for Voltrek and Highland + 10-year life, 10% residual",High,Highland Electric Fleets,,,578512.46,
+Inflate existing unit fixed costs,Low,portfolio,,,22171.78,13435.8
 Inflate existing unit fixed costs,Low,Zipcar,,,-103485.46,
-Inflate existing unit fixed costs,Low,Voltrek,,,-39319.61,
-Inflate existing unit fixed costs,Low,Highland Electric Fleets,,,-34807.12,
-Inflate existing unit fixed costs,Medium,portfolio,,,122915.97,89051.39
-Inflate existing unit fixed costs,Medium,Zipcar,,,68510.03,
-Inflate existing unit fixed costs,Medium,Voltrek,,,27178.75,
-Inflate existing unit fixed costs,Medium,Highland Electric Fleets,,,27227.19,
-Inflate existing unit fixed costs,High,portfolio,,,838086.53,585451.42
+Inflate existing unit fixed costs,Low,Voltrek,,,73734.72,
+Inflate existing unit fixed costs,Low,Highland Electric Fleets,,,51922.51,
+Inflate existing unit fixed costs,Medium,portfolio,,,586619.28,420426.72
+Inflate existing unit fixed costs,Medium,Zipcar,,,100648.85,
+Inflate existing unit fixed costs,Medium,Voltrek,,,300527.27,
+Inflate existing unit fixed costs,Medium,Highland Electric Fleets,,,185443.16,
+Inflate existing unit fixed costs,High,portfolio,,,1794650.14,1245948.56
 Inflate existing unit fixed costs,High,Zipcar,,,544117.36,
-Inflate existing unit fixed costs,High,Voltrek,,,171196.21,
-Inflate existing unit fixed costs,High,Highland Electric Fleets,,,122772.97,
+Inflate existing unit fixed costs,High,Voltrek,,,696383.75,
+Inflate existing unit fixed costs,High,Highland Electric Fleets,,,554149.04,

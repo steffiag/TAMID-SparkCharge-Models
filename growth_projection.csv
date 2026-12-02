@@ -4,64 +4,64 @@ Low,Zipcar,2028,21.0,2100.0,46200.0,1,22638.0,40905.35,-18267.35,partner,,
 Low,Zipcar,2029,22.1,2205.0,48510.0,1,23769.9,42040.07,-18270.17,partner,,
 Low,Zipcar,2030,23.2,2315.3,50935.5,1,24958.4,43279.19,-18320.79,partner,,
 Low,Zipcar,2031,24.3,2431.0,53482.3,1,26206.31,44632.3,-18425.98,partner,,
-Low,Voltrek,2028,7.0,1260.0,27720.0,,13582.8,22452.98,-8870.18,partner,Shared fleet pool,
-Low,Voltrek,2029,7.4,1323.0,29106.0,,14261.94,23133.82,-8871.88,partner,Shared fleet pool,
-Low,Voltrek,2030,7.7,1389.2,30561.3,,14975.04,23877.29,-8902.25,partner,Shared fleet pool,
-Low,Voltrek,2031,8.1,1458.6,32089.4,,15723.79,24689.15,-8965.37,partner,Shared fleet pool,
-Low,Highland Electric Fleets,2028,2.0,360.0,27000.0,,14040.0,21869.79,-7829.79,partner,Shared fleet pool,
-Low,Highland Electric Fleets,2029,2.1,378.0,28350.0,,14742.0,22532.94,-7790.94,partner,Shared fleet pool,
-Low,Highland Electric Fleets,2030,2.2,396.9,29767.5,,15479.1,23257.1,-7778.0,partner,Shared fleet pool,
-Low,Highland Electric Fleets,2031,2.3,416.7,31255.9,,16253.06,24047.88,-7794.82,partner,Shared fleet pool,
-Medium,Zipcar,2027,50.0,7500.0,165000.0,1,80850.0,70926.93,9923.07,partner,,
-Medium,Zipcar,2028,57.5,8883.7,195442.5,1,97682.16,80246.62,17435.54,partner,,
-Medium,Zipcar,2029,66.1,10522.8,231501.6,1,118018.61,91616.97,26401.64,partner,,
-Medium,Zipcar,2030,76.0,12464.3,274213.7,2,142588.91,136709.97,5878.94,partner,,
-Medium,Zipcar,2031,87.5,14763.9,324806.1,2,172274.49,153634.57,18639.92,partner,,
-Medium,Voltrek,2028,17.0,3655.0,80410.0,,40188.92,38865.96,1322.96,partner,Shared fleet pool,
-Medium,Voltrek,2029,19.5,4329.3,95245.6,,48555.85,43544.01,5011.84,partner,Shared fleet pool,
-Medium,Voltrek,2030,22.5,5128.1,112818.5,,58664.69,49251.39,9413.3,partner,Shared fleet pool,
-Medium,Voltrek,2031,25.9,6074.2,133633.5,,70878.09,56214.6,14663.49,partner,Shared fleet pool,
-Medium,Highland Electric Fleets,2028,4.0,720.0,54000.0,,28641.6,26100.75,2540.85,partner,Shared fleet pool,
-Medium,Highland Electric Fleets,2029,4.6,852.8,63963.0,,34604.49,29242.34,5362.16,partner,Shared fleet pool,
-Medium,Highland Electric Fleets,2030,5.3,1010.2,75764.2,,41808.8,33075.18,8733.63,partner,Shared fleet pool,
-Medium,Highland Electric Fleets,2031,6.1,1196.6,89742.7,,50512.98,37751.38,12761.6,partner,Shared fleet pool,
+Low,Voltrek,2028,13.0,2340.0,175500.0,,85995.0,66167.17,19827.83,partner,Shared fleet pool,
+Low,Voltrek,2029,13.7,2457.0,184275.0,,90294.75,70477.64,19817.11,partner,Shared fleet pool,
+Low,Voltrek,2030,14.3,2579.8,193488.8,,94809.49,75184.66,19624.82,partner,Shared fleet pool,
+Low,Voltrek,2031,15.0,2708.8,203163.2,,99549.96,80324.74,19225.22,partner,Shared fleet pool,
+Low,Highland Electric Fleets,2028,7.0,1260.0,94500.0,,49140.0,35628.48,13511.52,partner,Shared fleet pool,
+Low,Highland Electric Fleets,2029,7.4,1323.0,99225.0,,51597.0,37949.5,13647.5,partner,Shared fleet pool,
+Low,Highland Electric Fleets,2030,7.7,1389.2,104186.2,,54176.85,40484.05,13692.8,partner,Shared fleet pool,
+Low,Highland Electric Fleets,2031,8.1,1458.6,109395.6,,56885.69,43251.78,13633.91,partner,Shared fleet pool,
+Medium,Zipcar,2027,50.0,8350.0,183700.0,1,90013.0,75727.22,14285.78,partner,,
+Medium,Zipcar,2028,57.5,9890.6,217592.6,1,108752.81,86103.14,22649.66,partner,,
+Medium,Zipcar,2029,66.1,11715.4,257738.5,1,131394.05,98762.13,32631.92,partner,,
+Medium,Zipcar,2030,76.0,13876.9,305291.2,2,158748.98,145427.32,13321.66,partner,,
+Medium,Zipcar,2031,87.5,16437.2,361617.5,2,191798.93,164270.04,27528.89,partner,,
+Medium,Voltrek,2028,25.0,4500.0,337500.0,,168682.5,108596.24,60086.26,partner,Shared fleet pool,
+Medium,Voltrek,2029,28.7,5330.2,399768.7,,203800.51,128231.14,75569.37,partner,Shared fleet pool,
+Medium,Voltrek,2030,33.1,6313.7,473526.1,,246229.74,172726.38,73503.36,partner,Shared fleet pool,
+Medium,Voltrek,2031,38.0,7478.6,560891.6,,297492.31,201952.64,95539.67,partner,Shared fleet pool,
+Medium,Highland Electric Fleets,2028,13.0,2340.0,175500.0,,93085.2,56470.04,36615.16,partner,Shared fleet pool,
+Medium,Highland Electric Fleets,2029,14.9,2771.7,207879.8,,112464.61,66680.19,45784.42,partner,Shared fleet pool,
+Medium,Highland Electric Fleets,2030,17.2,3283.1,246233.6,,135878.61,89817.72,46060.9,partner,Shared fleet pool,
+Medium,Highland Electric Fleets,2031,19.8,3888.8,291663.7,,164167.18,105015.37,59151.81,partner,Shared fleet pool,
 High,Zipcar,2027,100.0,20000.0,440000.0,2,215600.0,170090.86,45509.14,partner,,
 High,Zipcar,2028,130.0,27300.0,600600.0,3,303122.82,244456.94,58665.88,partner,,
 High,Zipcar,2029,169.0,37264.5,819819.0,4,426175.53,337547.87,88627.66,partner,,
 High,Zipcar,2030,219.7,50866.0,1119052.9,5,599181.48,456563.29,142618.19,partner,,
 High,Zipcar,2031,285.6,69432.1,1527507.3,6,842419.21,611569.54,230849.66,partner,,
-High,Voltrek,2028,34.0,8500.0,187000.0,,94378.9,67767.14,26611.76,partner,Shared fleet pool,
-High,Voltrek,2029,44.2,11602.5,255255.0,,132692.01,106433.54,26258.47,partner,Shared fleet pool,
-High,Voltrek,2030,57.5,15837.4,348423.1,,186558.34,133909.75,52648.59,partner,Shared fleet pool,
-High,Voltrek,2031,74.7,21618.1,475597.5,,262291.69,192343.97,69947.72,partner,Shared fleet pool,
-High,Highland Electric Fleets,2028,8.0,1440.0,108000.0,,57844.8,39138.24,18706.56,partner,Shared fleet pool,
-High,Highland Electric Fleets,2029,10.4,1965.6,147420.0,,81326.9,61469.64,19857.26,partner,Shared fleet pool,
-High,Highland Electric Fleets,2030,13.5,2683.0,201228.3,,114341.55,77338.25,37003.3,partner,Shared fleet pool,
-High,Highland Electric Fleets,2031,17.6,3662.4,274676.6,,160758.5,111086.36,49672.14,partner,Shared fleet pool,
-Low,,2028,,1620.0,54720.0,1,,,,unit_pool,Shared fleet pool,29714.29
-Low,,2029,,1701.0,57456.0,1,,,,unit_pool,Shared fleet pool,29714.29
-Low,,2030,,1786.1,60328.8,1,,,,unit_pool,Shared fleet pool,29714.29
-Low,,2031,,1875.4,63345.2,1,,,,unit_pool,Shared fleet pool,29714.29
-Medium,,2028,,4375.0,134410.0,1,,,,unit_pool,Shared fleet pool,29428.57
-Medium,,2029,,5182.2,159208.6,1,,,,unit_pool,Shared fleet pool,29428.57
-Medium,,2030,,6138.3,188582.6,1,,,,unit_pool,Shared fleet pool,29428.57
-Medium,,2031,,7270.8,223376.1,1,,,,unit_pool,Shared fleet pool,29428.57
-High,,2028,,9940.0,295000.0,1,,,,unit_pool,Shared fleet pool,29285.71
-High,,2029,,13568.1,402675.0,2,,,,unit_pool,Shared fleet pool,59303.57
-High,,2030,,18520.5,549651.4,2,,,,unit_pool,Shared fleet pool,59303.57
-High,,2031,,25280.4,750274.1,3,,,,unit_pool,Shared fleet pool,90841.08
+High,Voltrek,2028,38.0,6840.0,513000.0,,258911.1,169756.06,89155.04,partner,Shared fleet pool,
+High,Voltrek,2029,49.4,9336.6,700245.0,,364016.06,223629.67,140386.39,partner,Shared fleet pool,
+High,Voltrek,2030,64.2,12744.5,955834.4,,511788.38,317274.25,194514.13,partner,Shared fleet pool,
+High,Voltrek,2031,83.5,17396.2,1304714.0,,719548.87,441459.97,278088.91,partner,Shared fleet pool,
+High,Highland Electric Fleets,2028,26.0,4680.0,351000.0,,187995.6,116148.89,71846.71,partner,Shared fleet pool,
+High,Highland Electric Fleets,2029,33.8,6388.2,479115.0,,264312.41,153009.77,111302.64,partner,Shared fleet pool,
+High,Highland Electric Fleets,2030,43.9,8719.9,653992.0,,371610.04,217082.38,154527.65,partner,Shared fleet pool,
+High,Highland Electric Fleets,2031,57.1,11902.7,892699.0,,522465.13,302051.56,220413.58,partner,Shared fleet pool,
+Low,,2028,,3600.0,270000.0,1,,,,unit_pool,Shared fleet pool,29714.29
+Low,,2029,,3780.0,283500.0,1,,,,unit_pool,Shared fleet pool,29714.29
+Low,,2030,,3969.0,297675.0,1,,,,unit_pool,Shared fleet pool,29714.29
+Low,,2031,,4167.5,312558.8,1,,,,unit_pool,Shared fleet pool,29714.29
+Medium,,2028,,6840.0,513000.0,1,,,,unit_pool,Shared fleet pool,29428.57
+Medium,,2029,,8102.0,607648.5,1,,,,unit_pool,Shared fleet pool,29428.57
+Medium,,2030,,9596.8,719759.6,2,,,,unit_pool,Shared fleet pool,60649.34
+Medium,,2031,,11367.4,852555.3,2,,,,unit_pool,Shared fleet pool,60649.34
+High,,2028,,11520.0,864000.0,2,,,,unit_pool,Shared fleet pool,58571.43
+High,,2029,,15724.8,1179360.0,2,,,,unit_pool,Shared fleet pool,58571.43
+High,,2030,,21464.4,1609826.4,3,,,,unit_pool,Shared fleet pool,89339.73
+High,,2031,,29298.8,2197413.0,4,,,,unit_pool,Shared fleet pool,120877.24
 Low,Portfolio total,2027,,,,,21560.0,,,revenue,,
-Low,Portfolio total,2028,,,,,50260.8,,,revenue,,
-Low,Portfolio total,2029,,,,,52773.84,,,revenue,,
-Low,Portfolio total,2030,,,,,55412.53,,,revenue,,
-Low,Portfolio total,2031,,,,,58183.16,,,revenue,,
-Medium,Portfolio total,2027,,,,,80850.0,,,revenue,,
-Medium,Portfolio total,2028,,,,,166512.68,,,revenue,,
-Medium,Portfolio total,2029,,,,,201178.95,,,revenue,,
-Medium,Portfolio total,2030,,,,,243062.4,,,revenue,,
-Medium,Portfolio total,2031,,,,,293665.56,,,revenue,,
+Low,Portfolio total,2028,,,,,157773.0,,,revenue,,
+Low,Portfolio total,2029,,,,,165661.65,,,revenue,,
+Low,Portfolio total,2030,,,,,173944.73,,,revenue,,
+Low,Portfolio total,2031,,,,,182641.97,,,revenue,,
+Medium,Portfolio total,2027,,,,,90013.0,,,revenue,,
+Medium,Portfolio total,2028,,,,,370520.51,,,revenue,,
+Medium,Portfolio total,2029,,,,,447659.17,,,revenue,,
+Medium,Portfolio total,2030,,,,,540857.33,,,revenue,,
+Medium,Portfolio total,2031,,,,,653458.42,,,revenue,,
 High,Portfolio total,2027,,,,,215600.0,,,revenue,,
-High,Portfolio total,2028,,,,,455346.52,,,revenue,,
-High,Portfolio total,2029,,,,,640194.44,,,revenue,,
-High,Portfolio total,2030,,,,,900081.37,,,revenue,,
-High,Portfolio total,2031,,,,,1265469.41,,,revenue,,
+High,Portfolio total,2028,,,,,750029.52,,,revenue,,
+High,Portfolio total,2029,,,,,1054504.0,,,revenue,,
+High,Portfolio total,2030,,,,,1482579.9,,,revenue,,
+High,Portfolio total,2031,,,,,2084433.22,,,revenue,,

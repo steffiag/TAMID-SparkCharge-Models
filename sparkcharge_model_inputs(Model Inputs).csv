@@ -1,14 +1,14 @@
 Direct service inputs,,,,,,,,,,,
 Partner,Partner type,Scenario,Start year,Year 1 EVs,Sessions / EV / year,kWh / EV / year,Fixed cost / unit / year,Cost / kWh,Revenue / kWh,Sessions / unit / year,Unit pool
 Zipcar,Car sharing,Low,2027,20,100,"2,200","$28,571",$0.2567,$0.49,12000,
-Zipcar,Car sharing,Medium,2027,50,150,"3,300","$28,571",$0.2567,$0.49,12000,
+Zipcar,Car sharing,Medium,2027,50,167,"3,674","$28,571",$0.2567,$0.49,12000,
 Zipcar,Car sharing,High,2027,100,200,"4,400","$28,571",$0.2567,$0.49,12000,
-Voltrek,Charging infrastructure installer,Low,2028,7,180,"3,960","$28,571",$0.2567,$0.49,12000,Shared fleet pool
-Voltrek,Charging infrastructure installer,Medium,2028,17,215,"4,730","$28,571",$0.2567,$0.49,12000,Shared fleet pool
-Voltrek,Charging infrastructure installer,High,2028,34,250,"5,500","$28,571",$0.2567,$0.49,12000,Shared fleet pool
-Highland Electric Fleets,Electric school bus fleet services,Low,2028,2,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
-Highland Electric Fleets,Electric school bus fleet services,Medium,2028,4,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
-Highland Electric Fleets,Electric school bus fleet services,High,2028,8,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
+Voltrek,Charging infrastructure installer,Low,2028,13,180,"13,500","$28,571",$0.2567,$0.49,8533,Shared fleet pool
+Voltrek,Charging infrastructure installer,Medium,2028,25,180,"13,500","$28,571",$0.2567,$0.49,8533,Shared fleet pool
+Voltrek,Charging infrastructure installer,High,2028,38,180,"13,500","$28,571",$0.2567,$0.49,8533,Shared fleet pool
+Highland Electric Fleets,Electric school bus fleet services,Low,2028,7,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
+Highland Electric Fleets,Electric school bus fleet services,Medium,2028,13,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
+Highland Electric Fleets,Electric school bus fleet services,High,2028,26,180,"13,500","$28,571",$0.2567,$0.52,8533,Shared fleet pool
 ,,,,,,,,,,,
 Growth scenarios and Mass Fleet Advisor referrals,,,,,,,,,,,
 Scenario,EV growth,Sessions / EV growth,Price growth,Cost inflation,New referred fleets (2027–31),EVs / referred fleet,Sessions / referred EV,,,,
@@ -20,7 +20,7 @@ Shared settings,Value,,,,,,,,,,
 Forecast start year,2027,,,,,,,,,,
 Forecast years,5,,,,,,,,,,
 Referral price / session,$25.00,,,,,,,,,,
-Referral share deferred to next year,16.65%,,,,,,,,,,
+Referral carryover share,33.3%,,,,,,,,,,
 Discount rate,10.0%,,,,,,,,,,
 Unit price,200000,,,,,,,,,,
 Unit life (years),7,,,,,,,,,,
