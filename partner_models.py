@@ -1,167 +1,114 @@
-""" Profitability and Cost models
+"""Compare year-1 annual cost and profit for the direct partners, using the units each volume actually needs."""
 
-Activating Virtual Environment: # source .venv/bin/activate
-
-Values we need for each partner (can add as many partners as you like):
-    - name/type of partner
-    - Low/medium/high estimates of the number of EVs served per year
-    - kWh delivered per EV (annually)
-    - Annual fixed cost
-    - Cost per kWh
-    - Revenue per kWh
-
-"""
-
-from dataclasses import dataclass
-from math import ceil
+import argparse
 
 import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter, StrMethodFormatter
+
+from model_inputs import DirectScenario, Partner, UnitSettings, color_map, load_inputs
+
+DOLLARS = FuncFormatter(lambda x, _: f"-${-x:,.0f}" if x < 0 else f"${x:,.0f}")
+POINTS = 600
 
 
-@dataclass
-class Scenario:
-    name: str
-    evs_served_per_year: int
-    kwh_per_ev_per_year: float
-
-    def annual_kwh(self) -> float:
-        return self.evs_served_per_year * self.kwh_per_ev_per_year
+def money(value: float) -> str:
+    return f"-${-value:,.0f}" if value < 0 else f"${value:,.0f}"
 
 
-@dataclass
-class Partner:
-    name: str
-    partner_type: str
-    annual_fixed_cost: float
-    cost_per_kwh: float
-    revenue_per_kwh: float
-    scenarios: list[Scenario]
-    location_type: str = "medium"
-
-
-ASSUMED_KWH_PER_SESSION = 20
-
-BASE_FIXED_COST = 10000
-location_multipliers = {'small' : 0.75, 'medium' : 1, 'large' : 1.25}
-def fixed_cost_multiplier(partner : Partner) -> float:
-    return BASE_FIXED_COST * location_multipliers[partner.location_type]
+def units_for(unit: UnitSettings, kwh: float, kwh_per_session: float) -> int:
+    return unit.units_needed(kwh / kwh_per_session, kwh)
 
 
 def annual_revenue(partner: Partner, kwh: float) -> float:
     return kwh * partner.revenue_per_kwh
 
 
-def annual_cost(partner: Partner, kwh: float) -> float:
-    return partner.annual_fixed_cost + kwh * partner.cost_per_kwh
+def annual_cost(partner: Partner, unit: UnitSettings, kwh: float, kwh_per_session: float) -> float:
+    return units_for(unit, kwh, kwh_per_session) * unit.annual_fixed_cost + kwh * partner.cost_per_kwh
 
 
-def annual_profit(partner: Partner, kwh: float) -> float:
-    return annual_revenue(partner, kwh) - annual_cost(partner, kwh)
+def annual_profit(partner: Partner, unit: UnitSettings, kwh: float, kwh_per_session: float) -> float:
+    return annual_revenue(partner, kwh) - annual_cost(partner, unit, kwh, kwh_per_session)
 
-partners = [
-    Partner(
-        name="Zipcar",  
-        partner_type="Car-sharing co.",
-        location_type="small",  
-        annual_fixed_cost=40_000,  # $200k equipment midpoint / assumed 5 years: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
-        cost_per_kwh=0.2310 / 0.90,  # MA commercial rate / assumed 90% efficiency: https://www.eia.gov/electricity/annual/html/epa_02_10.html
-        revenue_per_kwh=0.49,  # https://content.boston.gov/departments/transportation/recharge-boston-electric-vehicle-resources
-        scenarios=[
-            Scenario(
-                "Low",
-                evs_served_per_year=20,  
-                kwh_per_ev_per_year=2_200,  # DOE average of 22 kWh * project notes 100 https://www.energy.gov/cmei/vehicles/articles/fotw-1319-december-4-2023-ev-charging-paid-dc-fast-charging-stations-average
-            ),
-            Scenario(
-                "Medium",
-                evs_served_per_year=50,  
-                kwh_per_ev_per_year=3_300,  # 150 sessions from project notes × same DOE average of 22 kWh.
-            ),
-            Scenario(
-                "High",
-                evs_served_per_year=100,  # Project notes, p. 3: assumed EV count.
-                kwh_per_ev_per_year=4_400,  # 200 sessions from project notes × same DOE average of 22 kWh.
-            ),
-        ],
-    ),
-    Partner(
-        name="Waymo",
-        partner_type="Autonomous ride-hailing",
-        location_type="small",
-        annual_fixed_cost=40_000,  # $200k equipment midpoint / assumed 5 years: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
-        cost_per_kwh=0.2310 / 0.90,  # MA commercial rate / assumed 90% efficiency: https://www.eia.gov/electricity/annual/html/epa_02_10.html
-        revenue_per_kwh=0.45,  # assumed fleet charging price.
-        scenarios=[
-            Scenario(
-                "Low",
-                evs_served_per_year=5, 
-                kwh_per_ev_per_year=5_720,  # 1,000 mi/week × 0.44 kWh/mi × 52 × assumed 25% share: https://www.fueleconomy.gov/m/m.do?action=vehicles&id=41413
-            ),
-            Scenario(
-                "Medium",
-                evs_served_per_year=12,  # Generic deployment example: https://www.masscec.com/sites/default/files/documents/Medium-Heavy%20Duty%20Mobile%20Charging%20Tech%20Inventory.pdf#page=13
-                kwh_per_ev_per_year=5_720,  # Same as low
-            ),
-            Scenario(
-                "High",
-                evs_served_per_year=50,  # Assumed expansion of a future Greater Boston pilot.
-                kwh_per_ev_per_year=5_720,  # Same as low
-            ),
-        ],
-    ),
-]
 
-max_kwh = max(scenario.annual_kwh() for partner in partners for scenario in partner.scenarios)
+def typical_kwh_per_session(partner: Partner) -> float:
+    ratios = sorted(s.kwh_per_session for s in partner.scenarios.values())
+    return ratios[len(ratios) // 2]
 
-kwh_range = [0, max(1, ceil(max_kwh * 1.1))]
 
-fig, (cost_ax, profit_ax) = plt.subplots(1, 2, figsize=(13, 5))
+def full_unit_summary(partner: Partner, unit: UnitSettings, kwh_per_session: float) -> str:
+    max_kwh = unit.max_kwh_per_unit(kwh_per_session)
+    margin = partner.revenue_per_kwh - partner.cost_per_kwh
+    best_profit = max_kwh * margin - unit.annual_fixed_cost
+    break_even_kwh = unit.annual_fixed_cost / margin if margin > 0 else float("inf")
+    break_even_price = partner.cost_per_kwh + unit.annual_fixed_cost / max_kwh
+    return (f"  One full unit: {max_kwh:,.0f} kWh/year, profit {money(best_profit)}. "
+            f"Break-even needs {break_even_kwh:,.0f} kWh per unit, or a price of "
+            f"${break_even_price:.2f}/kWh at full use (now ${partner.revenue_per_kwh:.2f}).")
 
-for partner in partners:
-    costs = [annual_cost(partner, kwh) for kwh in kwh_range]
-    profits = [annual_profit(partner, kwh) for kwh in kwh_range]
 
-    cost_line, = cost_ax.plot(kwh_range, costs, label=partner.name)
-    color = cost_line.get_color()
-    profit_ax.plot(kwh_range, profits, label=partner.name, color=color)
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Year-1 cost and profit by partner.")
+    parser.add_argument("--no-show", action="store_true", help="Save the chart without opening a window.")
+    args = parser.parse_args()
 
-    print(f"\n{partner.name} | {partner.partner_type}")
+    partners, _, settings = load_inputs()
+    unit = settings.unit
+    colors = color_map(["Fleet (Mass Fleet Advisor)"] + [p.name for p in partners])
+    max_kwh = max(s.annual_kwh() for p in partners for s in p.scenarios.values())
 
-    for scenario in partner.scenarios:
-        kwh = scenario.annual_kwh()
-        revenue = annual_revenue(partner, kwh)
-        cost = annual_cost(partner, kwh)
-        profit = annual_profit(partner, kwh)
+    fig, (cost_ax, profit_ax) = plt.subplots(1, 2, figsize=(13, 5), layout="constrained")
 
-        cost_ax.scatter(kwh, cost, color=color, zorder=3)
-        profit_ax.scatter(kwh, profit, color=color, zorder=3)
-        profit_ax.annotate(
-            scenario.name,
-            (kwh, profit),
-            xytext=(5, 5),
-            textcoords="offset points",
-            fontsize=8,
-        )
+    for partner in partners:
+        color = colors[partner.name]
+        ratio = typical_kwh_per_session(partner)
+        # Each line stops a little past that partner's own volumes, but always shows one full unit
+        line_end = max(1.2 * max(s.annual_kwh() for s in partner.scenarios.values()),
+                       1.1 * unit.max_kwh_per_unit(ratio))
+        kwh_grid = [line_end * i / POINTS for i in range(1, POINTS + 1)]
 
-        print(
-            f"  {scenario.name:6} | {kwh:,.1f} kWh | "
-            f"Revenue ${revenue:,.2f} | Cost ${cost:,.2f} | "
-            f"Profit ${profit:,.2f}"
-        )
+        # Steps in the lines are where another unit becomes necessary
+        costs = [annual_cost(partner, unit, kwh, ratio) for kwh in kwh_grid]
+        profits = [annual_profit(partner, unit, kwh, ratio) for kwh in kwh_grid]
+        cost_ax.plot(kwh_grid, costs, label=partner.name, color=color, linewidth=1.2)
+        profit_ax.plot(kwh_grid, profits, label=partner.name, color=color, linewidth=1.2)
 
-cost_ax.set(
-    title="Annual cost to SparkCharge",
-    xlabel="Energy delivered per year (kWh)",
-    ylabel="Annual cost ($)",
-)
-profit_ax.set(
-    title="Annual profit for SparkCharge",
-    xlabel="Energy delivered per year (kWh)",
-    ylabel="Annual profit ($)",
-)
-profit_ax.axhline(0, color="gray", linestyle="--", linewidth=1, label='Break Even')
-cost_ax.legend(fontsize=8)
-profit_ax.legend(fontsize=8)
+        print(f"\n{partner.name} | {partner.partner_type} | {ratio:,.0f} kWh/session")
+        print(full_unit_summary(partner, unit, ratio))
 
-fig.tight_layout()
-plt.show()
+        scenario: DirectScenario
+        for scenario in partner.scenarios.values():
+            kwh = scenario.annual_kwh()
+            units = units_for(unit, kwh, scenario.kwh_per_session)
+            revenue = annual_revenue(partner, kwh)
+            cost = annual_cost(partner, unit, kwh, scenario.kwh_per_session)
+            profit = revenue - cost
+
+            cost_ax.scatter(kwh, cost, color=color, zorder=3)
+            profit_ax.scatter(kwh, profit, color=color, zorder=3)
+            if kwh > max_kwh * 0.15:  # label only points that don't pile up near zero
+                profit_ax.annotate(f"{scenario.name} ({units} units)", (kwh, profit), xytext=(0, 10),
+                                   textcoords="offset points", ha="center", fontsize=8,
+                                   bbox={"facecolor": "white", "edgecolor": "none", "pad": 1.5})
+
+            print(f"  {scenario.name:6} | {kwh:9,.0f} kWh | {units} unit(s) | Revenue ${revenue:>9,.0f} | "
+                  f"Cost ${cost:>9,.0f} | Profit {money(profit):>9}")
+
+    cost_ax.set(title="Year-1 cost with dedicated units", xlabel="Energy delivered per year (kWh)",
+                ylabel="Annual cost ($)")
+    profit_ax.set(title="Year-1 profit with dedicated units", xlabel="Energy delivered per year (kWh)",
+                  ylabel="Annual profit ($)")
+    profit_ax.axhline(0, color="gray", linestyle="--", linewidth=1, label="Break even")
+    for ax in (cost_ax, profit_ax):
+        ax.yaxis.set_major_formatter(DOLLARS)
+        ax.xaxis.set_major_formatter(StrMethodFormatter("{x:,.0f}"))
+        ax.legend(fontsize=8)
+
+    fig.savefig("partner_charts.png", dpi=150)
+    if not args.no_show:
+        plt.show()
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    main()
